@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل الفعالية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header & Navbar -->
+  <nav class="navbar navbar-expand-lg bg-primary navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Logo" width="40"> دليل الفعاليات
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+        <button class="btn btn-outline-light ms-3" id="darkModeToggle">🌙 وضع ليلي</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container my-4">
+    
+    <!-- عنوان وتفاصيل الفعالية -->
+    <div class="row">
+      <div class="col-md-8">
+        <span class="badge bg-info mb-2">ثقافة</span>
+        <h2>🎉 مهرجان الثقافة والتراث</h2>
+        <p class="lead">معرض فني ومسرحيات وعروض فلكلورية من مختلف الثقافات العربية والعالمية.</p>
+        
+        <div class="d-flex gap-4 mb-3">
+          <p><strong>📅 التاريخ:</strong> 2026-05-01</p>
+          <p><strong>⏰ الوقت:</strong> 10:00 صباحاً - 8:00 مساءً</p>
+          <p><strong>📍 المكان:</strong> القاعة الكبرى - مبنى الأنشطة الطلابية</p>
+        </div>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">📅 أضف للتقويم</button>
+        <button class="btn btn-secondary btn-lg" onclick="alert('تم نسخ الرابط!')">🔗 شارك</button>
+      </div>
+    </div>
+
+    <!-- صورة رئيسية -->
+    <img src="https://picsum.photos/1200/400?random=10" class="img-fluid rounded my-4" alt="مهرجان الثقافة">
+
+    <!-- وصف كامل -->
+    <div class="row mt-4">
+      <div class="col-md-8">
+        <h4>📝 وصف الفعالية</h4>
+        <p>انضم إلينا في رحلة ثقافية فريدة من نوعها حيث نستعرض التراث الغني لمختلف الثقافات. يتضمن المهرجان:</p>
+        <ul>
+          <li>معرض فني يضم لوحات ومنحوتات لفنانين محليين وعالميين</li>
+          <li>عروض مسرحية قصيرة من إعداد طلاب قسم الفنون المسرحية</li>
+          <li>فرق فلكلورية تقدم رقصات تقليدية من مختلف المناطق</li>
+          <li>أركان طعام تقدم مأكولات تقليدية من مختلف البلدان</li>
+          <li>ورش عمل حية للحرف اليدوية التقليدية</li>
+        </ul>
+        <p>الدعوة عامة لجميع الطلاب وأعضاء هيئة التدريس والجمهور الخارجي.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">ℹ️ معلومات إضافية</h5>
+            <p><strong>الجهة المنظمة:</strong> عمادة شؤون الطلاب</p>
+            <p><strong>الحضور:</strong> مجاني (يتطلب تسجيل مسبق)</p>
+            <p><strong>للتواصل:</strong> culture@svu.edu</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- خريطة ثابتة -->
+    <h4 class="mt-5">📍 الموقع على الخريطة</h4>
+    <img src="https://picsum.photos/800/300?random=map" class="img-fluid rounded" alt="خريطة الموقع">
+    
+    <h4 class="mt-5">📸 معرض الصور</h4>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <img src="https://picsum.photos/300/200?random=101" class="img-fluid rounded" alt="صورة 1">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://picsum.photos/300/200?random=102" class="img-fluid rounded" alt="صورة 2">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://picsum.photos/300/200?random=103" class="img-fluid rounded" alt="صورة 3">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://picsum.photos/300/200?random=104" class="img-fluid rounded" alt="صورة 4">
+      </div>
+    </div>
+
+    <!-- فعاليات ذات صلة -->
+    <h4 class="mt-5">🔗 فعاليات ذات صلة</h4>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://picsum.photos/400/200?random=15" class="card-img-top" alt="معرض الكتاب">
+          <div class="card-body">
+            <h6 class="card-title">معرض الكتاب الجامعي</h6>
+            <p class="card-text">📅 2026-05-05 | 📍 مكتبة الجامعة</p>
+            <a href="event.html" class="btn btn-sm btn-outline-primary">عرض التفاصيل</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://picsum.photos/400/200?random=12" class="card-img-top" alt="حفل موسيقي">
+          <div class="card-body">
+            <h6 class="card-title">حفل موسيقي للفرقة الجامعية</h6>
+            <p class="card-text">📅 2026-05-10 | 📍 المسرح الجامعي</p>
+            <a href="event.html" class="btn btn-sm btn-outline-primary">عرض التفاصيل</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://picsum.photos/400/200?random=13" class="card-img-top" alt="يوم عائلي">
+          <div class="card-body">
+            <h6 class="card-title">اليوم العائلي المفتوح</h6>
+            <p class="card-text">📅 2026-05-15 | 📍 الحديقة الجامعية</p>
+            <a href="event.html" class="btn btn-sm btn-outline-primary">عرض التفاصيل</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal حجز مكان -->
+  <div class="modal fade" id="bookingModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">✅ تأكيد الحجز</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>تم إضافة <strong>مهرجان الثقافة والتراث</strong> إلى تقويمك.</p>
+          <p>📅 التاريخ: 2026-05-01 | ⏰ 10:00 صباحاً</p>
+          <p>📍 المكان: القاعة الكبرى</p>
+          <div class="alert alert-success mt-3">
+            سيتم إرسال تذكير على بريدك الإلكتروني قبل الفعالية بيوم.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">تم</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-2">📧 info@svu-events.com | 📞 0123456789</p>
+      <p class="mb-2">
+        <a href="#" class="text-white mx-2">فيسبوك</a> |
+        <a href="#" class="text-white mx-2">تويتر</a> |
+        <a href="#" class="text-white mx-2">إنستغرام</a>
+      </p>
+      <p class="mt-3">© 2026 دليل فعاليات الجامعة الافتراضية - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="btn btn-primary position-fixed bottom-0 end-0 m-4" style="display:none;">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
